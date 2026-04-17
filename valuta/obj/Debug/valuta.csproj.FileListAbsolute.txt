@@ -1,0 +1,8 @@
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\bin\Debug\valuta.exe.config
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\bin\Debug\valuta.exe
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\bin\Debug\valuta.pdb
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\obj\Debug\valuta.csproj.AssemblyReference.cache
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\obj\Debug\valuta.csproj.CoreCompileInputs.cache
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\obj\Debug\valuta.exe
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\obj\Debug\valuta.pdb
+D:\Munka\12C\horváth\ezt is az orbán ellopta\valuta\obj\Debug\valuta.exe.config
